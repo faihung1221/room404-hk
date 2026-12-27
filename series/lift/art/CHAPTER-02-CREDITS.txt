@@ -1,0 +1,59 @@
+第二章《最後一班𨋢》素材來源
+
+場景模型
+
+下列 26 款模型及配套材質由 Poly Haven  https://polyhaven.com/license 以 CC0 1.0 提供。製作用 Poly Haven API  https://github.com/Poly-Haven/Public-API/blob/master/ToS.md 取得原始 glTF 及貼圖，檢查檔案完整性後，在本機 Blender 整理模型、法線及 UV。遊戲只讀取本機壓縮版，無需登入、API 金鑰、網站連線或生成點數。吊扇葉同掛鐘指針分離處理。表列面數以遊戲模型為準。
+
+| 位置／用途 | 來源 | 作者 | 三角面 |
+
+| 更亭及辦公室文件夾 | Clipboard  https://polyhaven.com/a/clipboard | ProgrammerOnCoffee | 900 |
+| 更亭、飯堂保溫壺 | Plastic Thermos  https://polyhaven.com/a/plastic_thermos | PierreB3D | 1100 |
+| 更亭、接待處釘書機 | Vintage Stapler  https://polyhaven.com/a/vintage_stapler | Mateusz Sadek | 865 |
+| 散落嘅筆同文具 | Stationery Supplies  https://polyhaven.com/a/stationery_supplies | Mateusz Sadek | 1733 |
+| 大堂、影樓同工場掛鐘 | Wall Clock  https://polyhaven.com/a/wall_clock | PierreB3D | 1086 |
+| 大堂閉路電視 | Security Camera 01  https://polyhaven.com/a/security_camera_01 | Alexander Otterbeck、Yann Kervran | 1670 |
+| 消防鐘掣 | Fire Alarm  https://polyhaven.com/a/fire_alarm | Slinc | 529 |
+| 舊工廈防護燈 | Industrial Wall Lamp  https://polyhaven.com/a/industrial_wall_lamp | Kuutti Siitonen | 920 |
+| 小心地滑牌 | Wet Floor Sign 01  https://polyhaven.com/a/WetFloorSign_01 | Fran Calvente | 216 |
+| 更亭、影樓與辦公室膠櫈 | Plastic Monobloc Chair 01  https://polyhaven.com/a/plastic_monobloc_chair_01 | Kuutti Siitonen | 939 |
+| 攝影棚同衣車木凳 | Painted Wooden Stool  https://polyhaven.com/a/painted_wooden_stool | Kirill Sannikov | 610 |
+| 地下大堂木殼掛鐘 | Vintage Telephone Wall Clock  https://polyhaven.com/a/vintage_telephone_wall_clock | Adrian C | 2756 |
+| 裁剪房拉尺 | Measuring Tape 01  https://polyhaven.com/a/measuring_tape_01 | Kuutti Siitonen | 880 |
+| 影樓及暗房菲林放映機 | Filmstrip Projector 8mm  https://polyhaven.com/a/filmstrip_projector_8mm | PeterM | 3749 |
+| 維修工具箱 | Metal Toolbox  https://polyhaven.com/a/metal_toolbox | Mateusz Sadek | 1911 |
+| 貨𨋢旁邊嘅工業推車 | Industrial Storage Cart  https://polyhaven.com/a/industrial_storage_cart | Jule Bielitz | 2560 |
+| 電箱 | Utility Box 02  https://polyhaven.com/a/utility_box_02 | James Ray Cock | 1240 |
+| 鋅盆旁邊嘅舊電水煲 | Vintage Electric Kettle  https://polyhaven.com/a/vintage_electric_kettle | SV Garip | 1670 |
+| 辦公室鐵枱 | Metal Office Desk  https://polyhaven.com/a/metal_office_desk | Ulan Cabanilla | 1897 |
+| 街舖捲閘 | Rollershutter Door  https://polyhaven.com/a/rollershutter_door | MP | 552 |
+| 沖曬房、倉庫鐵架 | Worn Metal Rack  https://polyhaven.com/a/worn_metal_rack | Luca B | 1900 |
+| 大堂黑色垃圾袋 | Trashbag  https://polyhaven.com/a/trashbag | Benny Weimer | 584 |
+| 舊紙箱 | Cardboard Box 01  https://polyhaven.com/a/cardboard_box_01 | Rahul Chaudhary | 828 |
+| 紗布膠紙 | Medical Tape  https://polyhaven.com/a/medical_tape | Miroslav Turura | 444 |
+| 接待枱舊攝錄機 | Vintage Video Camera  https://polyhaven.com/a/vintage_video_camera | James Ray Cock、Jenelle van Heerden | 2680 |
+| 工場、辦公室吊扇 | Ceiling Fan  https://polyhaven.com/a/ceiling_fan | Ulan Cabanilla | 2118 |
+
+原有材質同模型基礎
+
+- 場景材質圖集用返第一章保留嘅水磨石、剝落油漆、金屬、胡桃木、灰泥、污漬磚、麻布同皮革掃描。舊化遮罩同雨聲沿用系列原件。下表嘅來源同樣採用 Poly Haven CC0  https://polyhaven.com/license。
+- 角色只取用 MPFB2  https://github.com/makehumancommunity/mpfb2/blob/30c159e4632ce72a6c0c6ec9650987cf432608cc/LICENSE.ASSETS.md 隨附 CC0 美術嘅手腳局部網格。角色臉部冇用人像、面部掃描或者演員相。頭髮、布面、眼孔同縫線由幾何模型製作。
+- 自製模型包括工業衣車、手輪、雙鏡機、閃光燈、紅線轆、剪刀、杯碗、檯燈、網罩風扇、閉路電視顯示器、放大機、舊手提電話、戒指盒、人台同摺閘。軟件製作同場景佈置用 Blender、Three.js 同原創程式。
+- 劇情相及驚嚇特寫由本機 Blender Cycles 渲染。先前嘅概念設計用過 ImageGen。遊戲角色、工廠、公司、事件均屬虛構。
+- 阿芳第三階段用原創四視圖經 Tripo 建模，經 Blender 減面、調整材質，再喺本機綁骨、加髮絲同縫線。網頁使用遊戲專用壓縮版。呢個角色唔屬於上面列出嘅 CC0 場景模型。
+
+| 材質 | 作者 | 原系列用途 |
+
+| painted_plaster_wall  https://polyhaven.com/a/painted_plaster_wall | Amal Kumar | 舊乳膠漆及細小批盪起伏 |
+| walnut_veneer  https://polyhaven.com/a/walnut_veneer | Jenelle van Heerden | 胡桃木皮、木地板 |
+| terrazzo_tiles  https://polyhaven.com/a/terrazzo_tiles | Amal Kumar | 水磨石骨料 |
+| dirty_tiles  https://polyhaven.com/a/dirty_tiles | Matterfield 攝影、Jenelle van Heerden 處理 | 廚廁釉磚及污漬 |
+| rough_linen  https://polyhaven.com/a/rough_linen | colormass 攝影、Rico Cilliers 處理 | 褶布及軟墊 |
+| metal_plate_02  https://polyhaven.com/a/metal_plate_02 | Rob Tuytel | 閘、窗花及金屬配件 |
+| peeling_painted_wall  https://polyhaven.com/a/peeling_painted_wall | Dimitrios Savva | 牆角受潮及油漆剝落 |
+| brown_leather  https://polyhaven.com/a/brown_leather | Rob Tuytel | 舊梳化表皮 |
+
+聲音、程式同字款
+
+本章沿用已完成嘅 Sound 原創音效、配音、追逐配樂及系列音檔，另有本機製作同剪接嘅環境聲。英語語音配廣東話文字。遊戲唔會上傳咪高峰、相簿或相機資料。遊戲內快門只保存遊戲畫面。
+
+Three.js、Meshoptimizer、fflate 0.8.2  https://github.com/101arrowz/fflate/blob/v0.8.2/LICENSE 按各自 MIT 授權使用。Noto Sans HK 同 Noto Serif HK 經子集化及改名後以 SIL Open Font License 1.1 使用。相關授權全文跟本機版附送。
