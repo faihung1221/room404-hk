@@ -1,5 +1,5 @@
-@font-face{font-family:Hei;src:url(art/hei.woff2?v=a60bb5dad3fa) format("woff2");font-display:swap}
-@font-face{font-family:Sung;src:url(art/sung.woff2?v=a60bb5dad3fa) format("woff2");font-display:swap}
+@font-face{font-family:Hei;src:url(art/hei.woff2?v=073e84a9d093) format("woff2");font-display:swap}
+@font-face{font-family:Sung;src:url(art/sung.woff2?v=073e84a9d093) format("woff2");font-display:swap}
 :root{color-scheme:dark;--ink:#eee8d9;--dim:#b4bfbc;--ocher:#e7c694;--teal:#8ce3d2;--red:#ee694a;--rule:#dbe2d22b;--black:#08100f;
  --t:max(13px,env(safe-area-inset-top));--b:max(17px,env(safe-area-inset-bottom));--l:max(15px,env(safe-area-inset-left));--r:max(15px,env(safe-area-inset-right));--size:18px;
  --title:Sung,"Songti TC","Noto Serif TC",serif;--plain:Hei,"PingFang HK","Microsoft JhengHei",sans-serif;--digits:Consolas,"Courier New",monospace;--h:100vh}
@@ -394,3 +394,11 @@ input[type=range]::-moz-range-thumb{width:19px;height:19px;border-radius:50%;bac
 #use.repel{bottom:calc(var(--b) + 4.5vh);min-height:clamp(58px,10vh,83px);width:min(78vw,325px);max-width:none;background:linear-gradient(120deg,#224e47,#112d28);border-color:#ecf4dc;font-size:clamp(19px,var(--size),24px)}
 #use.repel.bell{background:linear-gradient(125deg,#b33d1a,#6d140e)}
 @media(max-height:520px){#rescue{bottom:calc(var(--b) + 68px);padding:6px}#rescue small{display:none}#use.repel{bottom:var(--b);min-height:53px}#rescue div{margin:4px 0 0}#rescue p{font-size:16px}.shutting .lower{gap:3px}.shutting .low{font-size:12px}.shutting .push{min-height:52px}}
+
+#tug.elevator{background:linear-gradient(0deg,#080c0df5,#060909dc);border-color:#995f4388;box-shadow:0 0 36px #0009}
+#tug.elevator button{border-color:#b7c8b583;background:#112022}
+#tug.elevator p{font-size:clamp(16px,4.6vw,20px);line-height:1.38;letter-spacing:.045em}
+#tug.elevator div{background:#331914}
+#tug.elevator button i{background:#2d6954}
+@media(max-height:640px){#tug.elevator{bottom:calc(var(--b) + 9px);padding:9px 13px}#tug.elevator button{min-height:52px}#tug.elevator div{margin:8px 0}}
+@media(max-height:445px){#tug.elevator{bottom:calc(var(--b) + 4px);padding:6px 12px}#tug.elevator small{display:none}#tug.elevator button{min-height:44px;margin-bottom:2px}}
