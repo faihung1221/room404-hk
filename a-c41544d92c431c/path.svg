@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 590">
+<defs><filter id="pencil"><feTurbulence type="fractalNoise" baseFrequency=".049" numOctaves="3" result="a"/><feDisplacementMap in="SourceGraphic" in2="a" scale="5"/></filter></defs>
+<path fill="#e7d9b8" d="M0 0h540v590H0z"/>
+<g font-family="serif" font-size="34" fill="#40392d" text-anchor="middle"><text x="270" y="56">回 家 的 路</text><text x="70" y="150">起點</text><text x="415" y="545">終點</text></g>
+<g filter="url(#pencil)" stroke-linejoin="round" stroke-linecap="round" stroke-width="8">
+<path stroke="#b4392a" fill="none" d="M53 177 Q93 205 147 177 L219 172 Q366 109 421 198 Q505 293 358 313 L164 311 C64 313 47 478 182 468 L373 468"/>
+<path fill="#c45536" stroke="#83412e" d="m127 143 76-62 76 63z"/><path d="M140 144h126v80H140z" stroke="#5c4235" fill="#ebba69"/><path d="M191 222v-50h29v50" stroke="#473f2d" fill="#6a8354"/>
+<path fill="#7bb5a8" stroke="#215e6b" d="m341 160 41 35q44-58 112 6-57 68-112 13l-47 39z"/><circle cx="458" cy="194" r="6" fill="#203441"/>
+<path fill="#e8c248" d="M187 244a65 65 0 1 0 65 86 64 64 0 0 1-65-86Z" stroke="#ac7c26"/>
+<path stroke="#554269" fill="#a788b1" d="m124 456 63-55 74 41-46 99Z"/><path stroke="#673f5f" fill="none" d="m187 401 28 140m-91-85 137-14M215 541q-26 24-59 9t-34 25"/>
+<path stroke="#ab8332" fill="#edcd5f" d="m410 389 18 48 52-3-40 33 19 44-48-29-44 29 16-45-38-31 47 2z"/>
+</g></svg>
