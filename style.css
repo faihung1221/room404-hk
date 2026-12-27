@@ -1,5 +1,5 @@
-@font-face{font-family:"Doorway Hei";src:url("a-cd1b65e1f70d67/hei.woff2") format("woff2");font-display:swap}
-@font-face{font-family:"Doorway Sung";src:url("a-cd1b65e1f70d67/sung.woff2") format("woff2");font-display:swap}
+@font-face{font-family:"Doorway Hei";src:url("a-51222b9eb84cb4/hei.woff2") format("woff2");font-display:swap}
+@font-face{font-family:"Doorway Sung";src:url("a-51222b9eb84cb4/sung.woff2") format("woff2");font-display:swap}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent;-webkit-user-select:none;user-select:none}
 :root{color-scheme:dark;--ink:#eee9dc;--accent:#ffc989;--top:max(14px,env(safe-area-inset-top));--bot:max(18px,env(safe-area-inset-bottom))}
 html,body{margin:0;background:#050706;color:var(--ink);height:100%;overscroll-behavior:none;overflow:hidden;font:16px/1.58 "Doorway Hei","Noto Sans HK","PingFang HK","Microsoft JhengHei",sans-serif}
@@ -56,7 +56,7 @@ h2{font-size:1.42rem}h3{font-size:1rem;color:#e6d8bd;font-weight:500;letter-spac
 .x{min-width:44px;padding:4px;background:transparent;border:none}
 .note,.warning{color:#c3c6bd;font-size:14px}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.primary{background-color:#8e3024;background-image:linear-gradient(103deg,#ba4f353b,#23080530),url('a-cd1b65e1f70d67/stock.webp');background-blend-mode:normal,soft-light;border-color:#bd735b;color:#fff5dc;font-weight:500;text-shadow:0 1px 4px #481003}
+.primary{background-color:#8e3024;background-image:linear-gradient(103deg,#ba4f353b,#23080530),url('a-51222b9eb84cb4/stock.webp');background-blend-mode:normal,soft-light;border-color:#bd735b;color:#fff5dc;font-weight:500;text-shadow:0 1px 4px #481003}
 .back{background:transparent;border-color:#d7ddcd30}
 .tile{flex-direction:column;padding:13px 6px;min-height:86px;font-size:15px}
 .tile svg{color:#d7be97;width:29px;height:29px}
@@ -92,7 +92,7 @@ h2{font-size:1.42rem}h3{font-size:1rem;color:#e6d8bd;font-weight:500;letter-spac
 .warning{font-size:clamp(12px,3.36cqw,14px);color:#b6b2a6;margin-top:1.9vh;line-height:1.65;letter-spacing:.026em}
 .warning p{display:flex;align-items:center;justify-content:center;gap:7px;color:#e2d9bf;margin-bottom:3px}
 .warning svg{height:17px;width:17px}
-#panel::after{position:absolute;content:"";inset:0;pointer-events:none;background:url("a-cd1b65e1f70d67/stock.webp");opacity:.036;mix-blend-mode:screen}
+#panel::after{position:absolute;content:"";inset:0;pointer-events:none;background:url("a-51222b9eb84cb4/stock.webp");opacity:.036;mix-blend-mode:screen}
 @media(max-height:695px){
  .menuActions{margin-bottom:3px;gap:2px}.menuActions button{min-height:46px}
  .brand{margin-top:2.5vh;gap:7px}.eng{font-size:10px}.warning{margin-top:9px}
@@ -205,9 +205,26 @@ article#evidence.large{scale:1;font-size:1.32em}
 #game.closeUp #subtitle{top:calc(var(--top, 0px) + 10%);bottom:auto;max-width:79%}
 #game.closeUp #toast{visibility:hidden}
 #game.closeUp #hud #stick,#game.closeUp #hud button:not(#use){opacity:.18}
+#game.struggle #hud>:not(#push):not(#pause){visibility:hidden;pointer-events:none}
+#game.struggle #hud button#pause{opacity:.76}
+#game.struggle #hud button#push{
+  left:50%;top:50%;transform:translate(-50%,-50%);width:clamp(70px,19cqw,92px);
+  opacity:1;transition:none;color:#fff2d6;border:1px solid #ffdebdc9;
+  background:radial-gradient(circle,#300c0966 0%,#1e080868 69%,#220905c0);
+  box-shadow:0 0 0 5px #12070680,0 4px 23px #0009,inset 0 0 21px #cc49274d;
+  font:700 clamp(32px,9cqw,42px)/1 "Doorway Hei","Microsoft JhengHei",sans-serif;letter-spacing:0
+}
+#push:before{content:"";position:absolute;inset:-6px;border-radius:50%;
+  background:conic-gradient(#ffd396 var(--pushed,0deg),#eab58b42 0);
+  -webkit-mask:radial-gradient(closest-side,transparent 91%,black 93%);mask:radial-gradient(closest-side,transparent 91%,black 93%)}
+#push span{position:absolute;top:calc(50% + 27vh);top:calc(50% + 27dvh);white-space:nowrap;font:600 15px/1.45 "Doorway Hei",sans-serif;
+  background:#150b09d9;letter-spacing:.06em;padding:3px 11px;border-radius:4px;pointer-events:none}
+#push:active b{transform:scale(.83)}
+#game.struggle #hud #push:active{background:#75251be0}
 
 
 .diagnostics{display:grid;grid-template-columns:auto 1fr;align-items:baseline;gap:5px 7px;margin:3px 0 6px;font-size:15px}
 .diagnostics dt{color:#d5ccba}
 .diagnostics dd{margin:0;text-align:right;font-variant-numeric:tabular-nums;color:#fef3d9}
 [data-mode=metrics] h2{font-size:clamp(18px,5.6vw,22px)}
+
