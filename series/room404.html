@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-Hant-HK" data-build="a45af6d2549a">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#070a09">
+<meta name="description" content="一張清拆前測量單，一間停留在二〇〇三年的舊屋。香港第一身 3D 恐怖密室。">
+<title>404號室｜ROOM 404</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23131916'/%3E%3Ctext x='4' y='42' fill='%23f5e6c9' font-size='32'%3E404%3C/text%3E%3C/svg%3E">
+<link rel="preload" as="image" href="../a-0c14425e8a905e/title.webp">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="../a-0c14425e8a905e/hei.woff2">
+<link rel="stylesheet" href="style.css?v=a45af6d2549a">
+</head>
+<body>
+<main id="game" data-mode="boot">
+<nav class="seriesBar" aria-label="系列選單"><a id="seriesBack" href="./#story">‹　章節選擇</a><span id="seriesPath">港詭異聞錄</span></nav>
+<canvas id="view" aria-label="404號室第一身視角"></canvas>
+<div id="shade"></div><div id="pressure"></div><div id="fade"></div>
+<div id="hud" hidden>
+  <div id="look" data-ctl="look"></div>
+  <div id="aim"></div><span id="prompt"></span><div id="veil"></div>
+  <button id="pause" data-act="pause" aria-label="暫停">Ⅱ</button>
+  <div id="stick" data-ctl="stick" aria-label="移動"><div id="nub"></div></div>
+  <button id="use" data-ctl="use" hidden>檢查</button>
+  <button id="run" data-ctl="run" aria-label="按住奔跑">跑</button>
+  <button id="crouch" data-act="crouch" aria-label="蹲行">蹲</button>
+  <button id="torch" data-act="torch" aria-label="電筒">電筒</button>
+  <button id="bag" data-act="bag" aria-label="背包">背包</button>
+  <div id="stamina"><i></i></div>
+  <div id="guide"></div>
+  <button id="push" hidden data-act="push" aria-label="連按推"><b>推</b><span></span></button>
+</div>
+<section id="panel" aria-live="polite"><div class="loading"><h1><img src="../a-0c14425e8a905e/title.webp" width="1112" height="324" alt="404號室"></h1><progress aria-label="載入進度" max="100" value="1"></progress><span>載入中</span></div></section>
+<div id="toast" role="status"></div><div id="subtitle" aria-live="polite"></div>
+<button id="audioUnlock" hidden data-act="audio">點按開啟聲音</button>
+<div id="rotate">請將手機轉回直屏</div>
+</main>
+<script>
+// An old index can briefly outlive its asset directory at a CDN edge.
+// Only recover during startup, once, and only if a different build is available.
+let checkedRelease=false
+window.recheckRoom404=async function(){
+  const url=new URL(location.href)
+  if(checkedRelease||url.searchParams.has('reloaded404')||navigator.onLine===false)return
+  checkedRelease=true
+  const abort=new AbortController(),timeout=setTimeout(()=>abort.abort(),6500)
+  try{
+    const current=document.documentElement.dataset.build
+    const probe=new URL('room404.html',url)
+    probe.searchParams.set('check404',Date.now())
+    const response=await fetch(probe,{cache:'no-store',signal:abort.signal})
+    if(!response.ok)return
+    const match=(await response.text()).match(/<html[^>]* data-build="([a-f0-9]{12})"/)
+    if(!match||match[1]===current)return
+    url.searchParams.set('v',match[1])
+    url.searchParams.set('reloaded404','1')
+    location.replace(url)
+  }catch{}finally{clearTimeout(timeout)}
+}
+window.addEventListener('error',function(e){
+  if(e.target.tagName!=='SCRIPT')return
+  document.querySelector('#panel').innerHTML='<div class="sheet">載入失敗，請檢查網絡連線。<button onclick="location.reload()">重新載入</button></div>'
+  window.recheckRoom404()
+},true)
+</script>
+<script defer src="game.js?v=a45af6d2549a"></script>
+</body></html>
